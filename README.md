@@ -1,2 +1,2 @@
-# nepolion-ai
-Official NEPOLION AI Project
+# XS Napolion
+Official XS NAPOLION Project
