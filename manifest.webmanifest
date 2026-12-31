@@ -1,0 +1,14 @@
+{
+  "id": "./",
+  "name": "XS NEPOLION",
+  "short_name": "XS NEPOLION",
+  "description": "Premium Global App Store & Digital Platform. Discover AI applications, digital tools, downloads and technology resources in one place.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#020308",
+  "background_color": "#020308"
+}
