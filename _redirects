@@ -1,0 +1,6 @@
+# XS-Napolion Cloudflare Pages Redirect Configuration
+
+# Route website pages to the main application.
+# Keep API requests handled by Cloudflare Pages Functions.
+
+/*    /index.html   200
