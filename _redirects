@@ -1,0 +1,7 @@
+# XS-Napolion — Cloudflare Pages redirects
+
+# Keep API routes separate from website page routing.
+/api/*  /api/:splat  200
+
+# Send unknown website paths to the main application page.
+/*  /index.html  200
