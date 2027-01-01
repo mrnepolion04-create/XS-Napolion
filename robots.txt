@@ -1,0 +1,10 @@
+# XS-Napolion Search Engine Crawling Rules
+
+User-agent: *
+Allow: /
+
+# API endpoints should not be indexed.
+Disallow: /api/
+
+# Sitemap
+Sitemap: https://mrnepolion04-create.github.io/XS-Napolion/sitemap.xml
