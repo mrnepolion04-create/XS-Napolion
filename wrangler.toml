@@ -4,6 +4,6 @@ pages_build_output_dir = "."
 
 [[d1_databases]]
 binding = "DB"
-database_name = "xs-napolion-db"
+database_name = "xs-napolion-db1"
 database_id = "9dc4a89e-a641-423f-90a5-d0eb37796418"
 migrations_dir = "migrations"
