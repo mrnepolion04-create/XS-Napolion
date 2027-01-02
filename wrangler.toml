@@ -3,6 +3,6 @@ compatibility_date = "2027-01-01"
 pages_build_output_dir = "."
 
 [[d1_databases]]
-binding = "DB1"
+binding = "DB"
 database_name = "xs-napolion-db"
-database_id = "YOUR_ACTUAL_DATABASE_ID
+database_id = "9dc4a89e-a641-423f-90a5-d0eb37796418"
